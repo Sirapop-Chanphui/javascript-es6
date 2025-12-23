@@ -10,5 +10,11 @@ let additionalOrders = [
 ];
 
 // Start coding here
+const addOrders = (data, addData) => {
+  data = [...data, ...addData];
+  return data;
+};
+let newOrders = addOrders(orders, additionalOrders);
 
 console.log(newOrders);
+console.log(orders);

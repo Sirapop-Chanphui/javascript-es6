@@ -12,5 +12,11 @@ let additionalProperties = {
 };
 
 // Start coding here
+const addProfile = (data, addData) => {
+  data = { ...data, ...addData };
+  return data;
+};
 
+let newStudentProfile = addProfile(studentProfile, additionalProperties);
 console.log(newStudentProfile);
+console.log(studentProfile);

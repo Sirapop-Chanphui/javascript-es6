@@ -13,5 +13,11 @@ let studentScores = {
 };
 
 // Start coding here
-
+const addProfileScore = (data, addData) => {
+  data = { ...data };
+  data.scores = { ...data.scores, ...addData };
+  return data;
+};
+let newStudentProfile = addProfileScore(studentProfile, studentScores);
 console.log(newStudentProfile);
+console.log(studentProfile);

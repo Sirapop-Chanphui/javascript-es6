@@ -10,5 +10,13 @@ let studentProfile = {
 let additionalHobbies = ["Painting", "Yoga"];
 
 // Start coding here
+const addStudentHobbies = (data, addData) => {
+  data = { ...data };
+  data.hobbies = [...data.hobbies, ...addData];
+  return data;
+};
+
+let newStudentProfile = addStudentHobbies(studentProfile, additionalHobbies);
 
 console.log(newStudentProfile);
+console.log(studentProfile);
